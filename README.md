@@ -1,4 +1,43 @@
-📄 1. README.md (novi, čisti)
+📄 1. README.md 
+
+HRVATSKA 360 — Otvoreni sustav forenzike i reforme
+
+„Istina ne treba vođu. Sustav bez skrivenih vrata — za čovjeka, prirodu i buduću inteligenciju.“
+HRVATSKA 360 je otvoreni reformski i forenzički okvir nastao spajanjem terenske građanske istrage (Dosje Koromačno) i algoritamske revizije javnih financija (Open Fiscal Forensics).
+Projekt nije politička stranka niti ideološki pokret. To je operativni nacrt koji pokazuje kako zamijeniti sustav temeljen na „dobroj volji“ pojedinaca sustavom u kojem pravila, matematika i javni podaci onemogućuju zlouporabu.
+
+Što rješavamo?
+
+Korupcija i institucijski nemar nisu samo pitanje pojedinaca — oni su posljedica rupa u mehanizmu:
+• Rascjepkane javne nabave ispod zakonskog praga.
+• Prostorni planovi i zahvati u okoliš bez stvarne strateške procjene (SPUO).
+• Gomilanje ravnatelja, agencija i duplih uprava bez mjerljivih rezultata.
+• Netransparentni ugovori i aneksi bez javnog alarma.
+
+Što sadrži Osnivački paket v1.0?
+
+Cjeloviti dokument dostupan je u datoteci `HRVATSKA_360_OSNIVACKI_PAKET_v1.md` i obuhvaća:
+1. Temeljnu povelju sustava: Filozofski i etički okvir (Čovjek, Priroda, AI) utemeljen na baštini Labinštine i načelima provjerljivosti.
+2. 7 antikorupcijskih zabrana: Konkretne mjere protiv kumulacije funkcija, cijepanja nabave, partijskog zapošljavanja i „crnih kutija“ u financijama.
+3. 12 reformskih modula: Operativna rješenja za lokalnu samoupravu, agencije, forenziku novca, prostor, pravosuđe, zdravstvo, obrazovanje, medije, javno dobro, digitalnu državu, energiju i građanske skupštine.
+4. Pravni paket za Sabor: Nacrt izmjena ključnih zakona (ZJN 2016, Zakon o prostornom uređenju, Zakon o sprječavanju sukoba interesa i dr.).
+
+Metodologija: Bez nagađanja
+
+Svaki podatak u ovom repozitoriju prolazi strogu klasifikaciju:
+• 🟢 FAKT — Dokazano primarnim dokumentom (URBROJ + SHA-256 hash).
+• 🟡 TVRDNJA / INDIKACIJA — Analitički ili matematički nalaz (Benfordova i Shannonova analiza).
+• 🔵 OTVORENO — Nacrt zakonske izmjene ili modula spreman za javnu raspravu.
+
+Kako se uključiti?
+
+Projekt je trenutno u Fazi 1: Javna rasprava (Q1 2027).
+• Pročitaj `HRVATSKA_360_OSNIVACKI_PAKET_v1.md`.
+• Provjeri otvorene stavke označene s [OTVORENO] (posebno točne članke zakona u Poglavlju 3 i 5).
+• Otvori Issue ili Pull Request prema uputama u `CONTRIBUTING.md`.
+Status: Nacrt za javnu raspravu (v1.0) | Licenca: Open Source Governance (CC BY-SA 4.0 / AGPLv3)
+
+
 markdown
 # Open Fiscal Forensics Framework (OFFF)
 
@@ -302,5 +341,7 @@ finalize export metadata structure and public audit report polish
 Kopaj duboko. 🤖🍏🍉🍒💪🏁🏆🎉🚀
 
 text
+
+*** Ažurirano 19.12.2026 ***
 
 ---
