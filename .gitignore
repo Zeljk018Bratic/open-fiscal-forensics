@@ -12,3 +12,7 @@ venv/
 temp_*
 test_*.csv
 signatures.db
+
+# Interni mozak - dvoslojna strategija, ne commitati
+HR360_MOZAK_v1.0.md
+HR360_MOZAK_*.md
