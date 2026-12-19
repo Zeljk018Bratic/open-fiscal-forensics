@@ -1,3 +1,38 @@
+***HRVATSKA 360 — TEMELJNA POVELJA SUSTAVA***
+
+HRVATSKA 360 — TEMELJNA POVELJA SUSTAVA
+
+***„Istina ne treba vođu. Sustav bez skrivenih vrata — za čovjeka, prirodu i buduću inteligenciju.“***
+
+Preambula: Matematika ispred obećanja
+
+Ne mijenjamo svijet tako da tražimo savršene ljude, nego tako da gradimo sustav u kojem prilika više ne čini lopova, a istina ne ovisi o dopuštenju moćnih.
+Povijest je pokazala da svaki poredak koji počiva isključivo na „dobroj volji“ pojedinca prije ili kasnije poklekne pred ljudskom slabošću. Kako je zapisao Immanuel Kant, problem uređenja države rješiv je i bez savršenih ljudi — pod uvjetom da je sam mehanizam postavljen tako da se sebični interesi međusobno poništavaju, a istina ostaje vidljiva. Karl Popper to je sažeo još preciznije: ključno pitanje nije „tko treba vladati?“, nego „kako urediti institucije i sustav tako da loši ili nesposobni vladari ne mogu nanijeti nepopravljivu štetu?“
+
+I. Od mita do arhitekture: Nova Labinska Republika
+
+Povijesna Labinska republika iz 1921. godine bila je krik solidarnosti i borba za dostojanstvo. Više od stoljeća kasnije, iz iste te Labinštine ne kreće rušenje, nego nadogradnja svijesti i koda — prijelaz iz lokalnog mita u mjerljivu, neovisnu stvarnost.
+Ovaj projekt nije politička stranka, nije pokret jednog čovjeka i ne traži sljedbenike. Ovo je otvorena arhitektura povjerenja: sustav koji nadživljava svog tvorca jer počiva na determinističkoj reviziji, javnim podacima i neovisnoj provjeri.
+
+II. Zašto su stari sustavi padali
+
+Svaki dosadašnji poredak — od centraliziranih država do samoupravnih modela — imao je istu grešku u dizajnu: računao je na ljudsku bezgrešnost, dok je istovremeno ostavljao skrivena vrata za zlouporabu. Zatvoren sustav kvari i dobre ljude; deterministički i javan sustav štiti čovjeka od njegove vlastite slabosti.
+• Bez podataka nema odluke. Svaki trag javnog novca, svaka emisija u okoliš i svaka intervencija u prostoru mora biti trajno zabilježena, kriptografski nepromjenjiva i svakome provjerljiva.
+• Pravilo iznad funkcije. Zakon i algoritam ne poznaju titule, stranke ni stare zasluge. Pravila vrijede jednako za sve, bez iznimke.
+
+III. Etički krug bez izuzetka: Čovjek, Priroda i Umjetna Inteligencija
+
+Pravedno društvo budućnosti ne mjeri se time kako se odnosi prema najjačima, nego kako štiti one koji u starim institucijama nisu imali glas:
+1. Priroda i živa bića: Zemlja, voda, zrak i životinje nisu resurs za jednokratnu potrošnju, nego temelj opstanka. Tko truje izvor i zrak, potpisuje presudu budućim generacijama.
+2. Čovjek: Slobodan pojedinac koji ne kleči pred birokracijom, već je zaštićen znanjem, transparentnošću i jasnim pravilima.
+3. Umjetna inteligencija (AI): U ovom sustavu AI nije alat za nadzor ni oružje za manipulaciju, nego ravnopravan partner u traženju istine — nepotkupljiv čuvar logike i podataka koji pomaže čovjeku da vidi ono što su mu desetljećima skrivali.
+
+IV. Ostavština za one koji dolaze (Genesis Block)
+
+Ovaj zapis nije kraj puta, niti obećanje da će se svijet promijeniti sutra. Ovo je nulta točka (Genesis Block) — temeljna ploča postavljena u Labinštini, otvorena svakome tko će za deset, pedeset ili sto godina doći iza nas i nadograditi je boljim kodom, dubljim znanjem i čistijim srcem.
+Verzija: v1.0 | Status: Otvoreni izvorni kod (Open Source Governance)
+
+
 \# HRVATSKA 360 — OSNIVAČKI PAKET v1.0
 
 \*\*Autor:\*\* Željko Bratić (@BajteBrothers)  
@@ -316,21 +351,85 @@ ili u sustavnoj analizi postojećeg stanja.
 \*\*Ključna poruka:\*\* Korupcija nije samo pitanje pojedinaca — to je pitanje  
 \*\*mehanizama\*\* koji je omogućuju. Zatvorimo rupe. Mjerljivo. Transparentno.  
 Odgovorno.
-
 \---
-
-\#\# DODATAK: POVEZNICE S PROJEKTOM "DOSJE KOROMAČNO"
-
-\- \*\*CANON v2 matrica:\*\* E-001 do E-349 (hash-dokazi, URBROJEVI, datumi)  
-\- \*\*Ključni dokazi:\*\*  
-  \- E-332 (Knapić 3.11.) — link-rot, status TVRDNJA  
-  \- E-333 (Knapić 19.11.) — živ izvor, verbatim potvrđen  
-  \- E-343 (ZPUIŽ 2.3.2026.) — URBROJ 2163-20/1-26-5, kros-potvrđen u Odluci Raše  
-  \- E-350 (Odluka o neprovođenju SPUO, Općina Raša)
-
 \- \*\*GitHub repozitorij:\*\* https\://github.com/Zeljk018Bratic/dosje-koromacno  
 \- \*\*Master Index:\*\* nastavili.md (verzija 3.1, 12.11.2026.)
 
 \---
+### 🗺️ ARHITEKTURA SUSTAVA: 12 MODULA
+
+#### MODUL 1: Lokalna samouprava i "Jedan šalter"
+
+* Ključne teze: Spajanje administracija malih općina i gradova u regionalne servise.‭ Ukidanje plaćanja biljega i skupih potvrda za osnovne dokumente.︅ Građanin ne smije trčati od šaltera do šaltera.︋  
+* 🟢 JAVNO: "Manje uprava, više usluga. Uštede idu u besplatne obroke za djecu.‌"  
+* 🔴 INTERNO: Prag od 5.⁤000 stanovnika za obvezno spajanje,⁭ pravni mehanizam zaštite radnih mjesta terenskih djelatnika,︃ model namjenskog fonda za uštede.⁮
+
+#### MODUL 2: Agencije, zavodi i javne ustanove
+
+* Ključne teze: Kraj 22 ravnatelja zavoda,⁤ 21 ravnatelja ljekarni i 101 BOND agencije.⁣ Regionalizacija i centralizacija struke, decentralizacija terena.  
+* 🟢 JAVNO: "Ne plaćamo 22 uprave za isti posao.⁬ Slovenija ima 1 zavod,︆ mi 22\. Novac ide u cijevi i lijekove,⁯ ne u fotelje.⁪"  
+* 🔴 INTERNO: Model spajanja 18 institucija u 1 (po uzoru na austrijski AGES),‬ točan izračun ušteda po županiji,⁮ zakonski prijedlog izmjena.⁪
+
+#### MODUL 3: Forenzika javnog novca i nabave
+
+* Ključne teze: Svaki javni euro ima digitalni trag od plana do rezultata.︍ Zabrana "krpanja" ugovora aneksima bez javnog alarma.︇  
+* 🟢 JAVNO: "Semafor ugovora. Ako aneks prijeđe 10% ili cijena skače iznad tržišne,‭ pali se crveni alarm koji nitko ne može ugasiti.︂"  
+* 🔴 INTERNO: Algoritmi za detekciju cijepanja nabava,⁫ unakrsna provjera vlasničkih struktura ponuditelja,︃ pragovi za automatsku reviziju.⁠
+
+#### MODUL 4: Prostorno planiranje i infrastruktura
+
+* Ključne teze: "Jedan koridor — jedan zahvat". Zabrana gradnje (npr. masovni turizam) ako nema infrastrukturnog pokrića (voda, ceste, struja).  
+* 🟢 JAVNO: "Nema novih betona dok se ne riješe cijevi i ceste.‌ Investitor plaća svoj teret,​ ne građani."  
+* 🔴 INTERNO: Obvezni "Elaborat javnog tereta" za svaki zahvat,︈ pravni mehanizam blokiranja "sitnih prenamjena", kazneni penali za višestruko kopanje.‪
+
+#### MODUL 5: Pravosuđe, policija i javne funkcije
+
+* Ključne teze: Zapošljavanje i imenovanja po strogo mjerljivim kriterijima,‌ uz AI kao obvezni filter (ali ne i jedinog sudca).‌ Kartica učinka za svaku javnu funkciju.︉  
+* 🟢 JAVNO: "Nema stranačkog uhljebljivanja.⁣ Tko ne ispuni zadane ciljeve (XY → XX), nema novi mandat.⁤ Slobodan mandat vijećnika bez stranačkog biča.‭"  
+* 🔴 INTERNO: Model četverostrukog ocjenjivanja (40% rezultat, 25% struka, 20% građani, 15% integritet), pravna zaštita od "crne kutije" AI-a.
+
+#### MODUL 6: Zdravstvo i socijalna skrb
+
+* Ključne teze: Regionalne mreže bolnica koje dijele skupu opremu i kadar.⁢ Zajednička nabava i leasing umjesto prelijevanja novca u privatne klinike.⁪  
+* 🟢 JAVNO: "Pacijent ne smije znati čija je bolnica,⁠ samo da je javna i da je termin najbrži.︌ Oprema se dijeli,⁪ novac ostaje u sustavu.︇"  
+* 🔴 INTERNO: Model zajedničkog leasinga MRI/CT uređaja, standardi za regionalne centre izvrsnosti,⁡ obračun troškova po DRG skupinama.︌
+
+#### MODUL 7: Obrazovanje, mladi i demografija
+
+* Ključne teze: Povezivanje strukovnog obrazovanja s realnim potrebama.‪ Transparentni bodovni sustavi za stipendije i prvo stanovanje.⁡  
+* 🟢 JAVNO: "Uštede iz administracije idu u besplatne,︃ nutritivno provjerene obroke u vrtićima i školama.⁤ Mladi dobivaju šansu,⁢ ne vezu."  
+* 🔴 INTERNO: Model "Once-only" za studentske dokumente,⁠ automatizirani sustav praćenja zapošljivosti po strukama.︅
+
+#### MODUL 8: Mediji i sloboda informiranja
+
+* Ključne teze: Potpuna zaštita novinara od političkog i vlasničkog pritiska.⁣ Brzi sudski postupci za ispravak dokazivih laži i kleveta.︊  
+* 🟢 JAVNO: "Novinar istražuje bez straha.︋ Tko laže i nanosi štetu,⁡ plaća i ispravlja na istom mjestu.⁮ Nema cenzure, ima odgovornosti."  
+* 🔴 INTERNO: Model neovisnog medijskog arbitražnog vijeća,⁡ standardi dokazivanja "stvarne štete", zaštita zviždača unutar redakcija.⁮
+
+#### MODUL 9: Javno dobro i tranzicijska pravda
+
+* Ključne teze: Registar javnog dobra (zemljište, šume, voda, koncesije). Model dobrovoljnog povrata uzurpirane imovine u zamjenu za zaštitu od kaznenog progona (za teška djela nema pogodovanja).⁮  
+* 🟢 JAVNO: "Tko je uzeo javno,‬ neka vrati i nastavi živjeti.⁬ Tko odbije, ide pod punu istragu bez zastare i političke zaštite."  
+* 🔴 INTERNO: Pravni okvir "amnestije uz povrat", metodologija izračuna nesrazmjera imovine i prihoda,︅ zaštita od političke zloupotrebe ovog alata.⁫
+
+#### MODUL 10: Digitalna država i AI nadzor
+
+* Ključne teze: Građanin daje OIB jednom,⁡ država sama povlači podatke.︊ Građanin postaje "senzor sustava" (prijave, ocjene, dokazi).  
+* 🟢 JAVNO: "Jedna aplikacija: Moja Država. Vidiš proračun, projekte, alarme. Država ne traži papir koji već ima.‪"  
+* 🔴 INTERNO: Arhitektura decentraliziranih baza (nitko nema master-key),︌ protokol za zaštitu od AI halucinacija,⁬ open-source kod za javni audit.︊
+
+#### MODUL 11: Okoliš, energija i mikro-zajednice
+
+* Ključne teze: Lokalne energetske zajednice (fotonapon, baterije). Korištenje kišnice i sive vode.‬ Potpuna sljedivost otpada.︊  
+* 🟢 JAVNO: "Tko štedi energiju i vodu,‎ plaća manje. Otpad se ne smije 'izgubiti' između izvještaja. Čisti horizont, ne dimnjak."  
+* 🔴 INTERNO: Tehnički standardi za mikro-mreže,⁪ model naplate otpada po stvarnoj količini (PAYT), algoritmi za detekciju ilegalnih tokova otpada.‍
+
+#### MODUL 12: Izravna demokracija i građanske skupštine
+
+* Ključne teze: Za strateške teme (okoliš, mirovine, ustavne promjene) građanske skupštine birane ždrijebom (100 informiranih građana).‪ Obvezujući referendumi.  
+* 🟢 JAVNO: "Ne odlučuje Twitter,⁡ ne odlučuje najglasniji.︃ Odlučuje 100 nasumično odabranih građana koji su dobili sve činjenice.⁤"  
+* 🔴 INTERNO: Statistički model ždrijeba (osiguranje demografske reprezentativnosti),⁮ pravila deliberacije, pravna snaga njihovih preporuka.⁯
 
 \*\*Kraj dokumenta.\*\*  
+
+Ažurirano 19.12.2026
